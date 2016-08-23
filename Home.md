@@ -1,3 +1,3 @@
 Pages
 #####
-* [Dictionary Editing](Dictionary_Editing)
+* [Commands](Commands)
