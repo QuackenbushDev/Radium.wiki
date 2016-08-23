@@ -13,4 +13,5 @@ Seed command:
 `php artisan db:seed --class=OperatorSeeder`
 
 Default username: admin@radium.radium
+
 Default password: radium
